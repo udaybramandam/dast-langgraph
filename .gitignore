@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# Project
+data/
+logs/
+*.log
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment files
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database backups
+*.sql.backup
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Build
+dist/
+build/
